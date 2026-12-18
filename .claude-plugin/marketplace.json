@@ -1,0 +1,16 @@
+{
+  "name": "zanoo",
+  "description": "Zanoo for Claude: the Zanoo connector plus skills for the inbox, WhatsApp templates, campaigns and leads.",
+  "owner": {
+    "name": "Codexlab",
+    "url": "https://zanoo.in"
+  },
+  "plugins": [
+    {
+      "name": "zanoo",
+      "source": "./",
+      "description": "Reply to customers, write WhatsApp templates, plan campaigns and follow up on leads in your Zanoo workspace.",
+      "category": "productivity"
+    }
+  ]
+}

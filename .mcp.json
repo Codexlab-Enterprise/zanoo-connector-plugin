@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zanoo": {
+      "type": "http",
+      "url": "https://mcp.zanoo.in/mcp"
+    }
+  }
+}

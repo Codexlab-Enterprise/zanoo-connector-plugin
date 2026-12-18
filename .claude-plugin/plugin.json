@@ -1,0 +1,19 @@
+{
+  "name": "zanoo",
+  "displayName": "Zanoo",
+  "version": "0.1.0",
+  "description": "Run your Zanoo inbox from Claude: reply to customers on WhatsApp, Instagram, Messenger, Telegram and web chat, write WhatsApp templates that get approved, plan campaigns safely and follow up on leads.",
+  "author": {
+    "name": "Codexlab",
+    "url": "https://zanoo.in"
+  },
+  "homepage": "https://zanoo.in/chatgpt-claude",
+  "repository": "https://github.com/Codexlab-Enterprise/zanoo-connector-plugin",
+  "license": "MIT",
+  "keywords": ["whatsapp", "instagram", "inbox", "templates", "campaigns", "leads", "crm", "customer-support"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://zanoo.in/chatgpt-claude",
+  "supportUrl": "https://zanoo.in/contact",
+  "privacyPolicyUrl": "https://zanoo.in/privacy",
+  "termsOfServiceUrl": "https://zanoo.in/terms"
+}
