@@ -1,0 +1,373 @@
+{
+  "$comment": "The Zanoo connector tool list. Copied by hand for now; it will be generated from the MCP server tool registry. kind: read = no change, write = changes data in Zanoo, send = reaches a customer. release v2 tools are planned, not live.",
+  "server": "https://mcp.zanoo.in/mcp",
+  "lowestLevelForScope": {
+    "zanoo.read": "Look only",
+    "inbox.reply": "Look and reply",
+    "contacts.write": "Look and reply",
+    "leads.write": "Look and reply",
+    "templates.write": "Full",
+    "campaigns.send": "Full",
+    "flows.run": "Full",
+    "knowledge.write": "Full"
+  },
+  "tools": [
+    {
+      "name": "get_workspace_overview",
+      "title": "Workspace overview",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_usage",
+      "title": "Plan and usage",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "list_conversations",
+      "title": "List conversations",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_conversation",
+      "title": "Read a conversation",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "search_messages",
+      "title": "Search messages",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "reply_to_conversation",
+      "title": "Reply to a conversation",
+      "scope": "inbox.reply",
+      "kind": "send",
+      "release": "v1"
+    },
+    {
+      "name": "send_template",
+      "title": "Send a template to one person",
+      "scope": "inbox.reply",
+      "kind": "send",
+      "release": "v1"
+    },
+    {
+      "name": "assign_conversation",
+      "title": "Assign a conversation",
+      "scope": "inbox.reply",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "close_conversation",
+      "title": "Close or reopen a conversation",
+      "scope": "inbox.reply",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "add_conversation_note",
+      "title": "Add an internal note",
+      "scope": "inbox.reply",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "find_contact",
+      "title": "Find a contact",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_contact",
+      "title": "Contact details",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "create_contact",
+      "title": "Create a contact",
+      "scope": "contacts.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "update_contact",
+      "title": "Update a contact",
+      "scope": "contacts.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "add_tags",
+      "title": "Add tags to contacts",
+      "scope": "contacts.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "remove_tags",
+      "title": "Remove tags from contacts",
+      "scope": "contacts.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "list_tags_and_segments",
+      "title": "Tags, segments and lists",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "list_templates",
+      "title": "List templates",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_template",
+      "title": "Template details",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "draft_template",
+      "title": "Check a template draft",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "submit_template",
+      "title": "Submit a template to Meta",
+      "scope": "templates.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "list_campaigns",
+      "title": "List campaigns",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_campaign_results",
+      "title": "Campaign results",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "prepare_campaign",
+      "title": "Prepare a campaign",
+      "scope": "campaigns.send",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "send_campaign",
+      "title": "Send a campaign",
+      "scope": "campaigns.send",
+      "kind": "send",
+      "release": "v1"
+    },
+    {
+      "name": "schedule_campaign",
+      "title": "Schedule a campaign",
+      "scope": "campaigns.send",
+      "kind": "send",
+      "release": "v1"
+    },
+    {
+      "name": "pause_campaign",
+      "title": "Pause or resume a campaign",
+      "scope": "campaigns.send",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "cancel_campaign",
+      "title": "Cancel a campaign",
+      "scope": "campaigns.send",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "list_leads",
+      "title": "List leads",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_lead",
+      "title": "Lead details",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "create_lead",
+      "title": "Create a lead",
+      "scope": "leads.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "update_lead",
+      "title": "Update a lead",
+      "scope": "leads.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "add_lead_note",
+      "title": "Add a lead note",
+      "scope": "leads.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "log_lead_activity",
+      "title": "Log a call, meeting or task",
+      "scope": "leads.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "list_chatflows",
+      "title": "List chatflows",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_chatflow_results",
+      "title": "Chatflow results",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "start_chatflow_for_contact",
+      "title": "Start a chatflow for a contact",
+      "scope": "flows.run",
+      "kind": "send",
+      "release": "v1"
+    },
+    {
+      "name": "list_instagram_comments",
+      "title": "List Instagram comments",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "reply_to_instagram_comment",
+      "title": "Reply to an Instagram comment",
+      "scope": "inbox.reply",
+      "kind": "send",
+      "release": "v1"
+    },
+    {
+      "name": "get_inbox_report",
+      "title": "Inbox report",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_campaign_report",
+      "title": "Campaign report",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_lead_report",
+      "title": "Lead report",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "get_ai_report",
+      "title": "AI agent report",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "search_knowledge",
+      "title": "Search the AI knowledge base",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v1"
+    },
+    {
+      "name": "add_knowledge_faq",
+      "title": "Teach the AI agent an FAQ",
+      "scope": "knowledge.write",
+      "kind": "write",
+      "release": "v1"
+    },
+    {
+      "name": "list_calls",
+      "title": "List calls",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v2"
+    },
+    {
+      "name": "get_call_summary",
+      "title": "Call summary",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v2"
+    },
+    {
+      "name": "create_template_with_ai",
+      "title": "Create a template with Zanoo AI",
+      "scope": "templates.write",
+      "kind": "write",
+      "release": "v2"
+    },
+    {
+      "name": "create_chatflow_draft",
+      "title": "Create a chatflow draft with Zanoo AI",
+      "scope": "flows.run",
+      "kind": "write",
+      "release": "v2"
+    },
+    {
+      "name": "import_contacts",
+      "title": "Import contacts",
+      "scope": "contacts.write",
+      "kind": "write",
+      "release": "v2"
+    },
+    {
+      "name": "list_client_workspaces",
+      "title": "List client workspaces",
+      "scope": "zanoo.read",
+      "kind": "read",
+      "release": "v2"
+    }
+  ]
+}

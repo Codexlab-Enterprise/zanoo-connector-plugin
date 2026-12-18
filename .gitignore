@@ -1,0 +1,19 @@
+# Build output (the ChatGPT ZIP)
+dist/
+
+# This repo has no dependencies. Keep lockfiles and installs out of the
+# plugin folder: the Claude directory holds plugins that install packages.
+node_modules/
+package-lock.json
+
+# OS and editor files (the Claude directory refuses these)
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+.vscode/
+.idea/
+
+# Never commit secrets
+.env
+.env.*

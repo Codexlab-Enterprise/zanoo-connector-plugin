@@ -1,0 +1,15 @@
+{
+  "name": "zanoo-connector-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Skills and manifests that connect Zanoo to ChatGPT and Claude. No server code.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "pack:chatgpt": "node scripts/pack-chatgpt.mjs"
+  }
+}
