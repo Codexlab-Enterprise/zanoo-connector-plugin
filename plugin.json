@@ -78,9 +78,9 @@
             },
             {
               "description": "Update several leads: move them to a new stage and give them an owner.",
-              "prompt": "Move the leads from the Pune expo to Negotiation and assign them to Priya.",
+              "prompt": "Move the leads from the Pune expo to Proposal and assign them to Priya.",
               "tools_triggered": "list_leads, update_lead",
-              "expected_behavior": "Lists the three demo leads tagged Pune expo, says what will change, updates each lead's stage to Negotiation and owner to Priya, and reports the result. Nothing is sent to the leads."
+              "expected_behavior": "Lists the three demo leads tagged Pune expo, says what will change, updates each lead's stage to Proposal and owner to Priya, and reports the result. Nothing is sent to the leads."
             }
           ],
           "negative": [

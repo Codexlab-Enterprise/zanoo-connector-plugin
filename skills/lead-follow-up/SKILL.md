@@ -14,14 +14,14 @@ description: Follow up on sales leads in Zanoo. Use when the person asks about l
 
 ## Decide the next step
 
-Typical stages run: New → Contacted → Interested → Negotiation → Won or Lost. Each workspace can name its own, so read the real stage names from `list_leads` or `get_lead` and use those.
+Typical stages run: New → Contacted → Qualified → Proposal → Won or Lost. Each workspace can name its own, so read the real stage names from `list_leads` or `get_lead` and use those.
 
 | Situation | Next step |
 |---|---|
 | New, never contacted | First message today. Introduce, answer what they asked, one clear question. |
 | Contacted, no reply for 2–3 days | One friendly nudge. After two nudges with no reply, suggest marking Lost or a later check-in. |
-| Interested | Send what they need to decide: price, catalogue, a visit or call slot. |
-| Negotiation | Agree the open point and a date. Log the call or meeting. |
+| Qualified | Send what they need to decide: price, catalogue, a visit or call slot. |
+| Proposal | Agree the open point and a date. Log the call or meeting. |
 | Won | Thank them, then log the activity. Suggest a utility template for order updates. |
 | Lost | Note the reason. Don't keep messaging. |
 

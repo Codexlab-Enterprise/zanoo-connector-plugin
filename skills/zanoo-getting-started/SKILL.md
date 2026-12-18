@@ -35,7 +35,7 @@ If they ask for something their level doesn't allow, say so and tell them how to
 - "What did Anita say yesterday?"
 - "Draft a WhatsApp template for a festive offer."
 - "How did last week's campaign do?"
-- "Show my leads in the Negotiation stage."
+- "Show my leads in the Proposal stage."
 - "Teach Zanoo we're closed on Sundays."
 
 Pick the ones that fit their level and channels.

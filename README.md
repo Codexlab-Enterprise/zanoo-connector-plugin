@@ -13,7 +13,7 @@ Ask in plain words, for example:
 - "Write a Diwali offer template, show me how it looks, and send it to Meta."
 - "Send it to everyone tagged VIP tomorrow at 10."
 - "How did last week's campaign do compared with the one before?"
-- "Move the leads from the Pune expo to Negotiation and assign them to Priya."
+- "Move the leads from the Pune expo to Proposal and assign them to Priya."
 - "Teach Zanoo we're closed on Sundays."
 
 The connector covers the inbox, contacts and tags, WhatsApp templates, campaigns, leads, chatflows, Instagram comments, reports and the Zanoo AI agent's knowledge. `tools.json` lists every tool.

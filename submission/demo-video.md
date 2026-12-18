@@ -12,7 +12,7 @@ One video, about 4 minutes, recorded in ChatGPT with the demo account. Record a 
 | 6 | 1:20 | Positive case 2 | "Reply to Ramesh that his order ships on Monday." → shown text and window → "Yes" → sent | "Nothing reaches a customer without your yes." |
 | 7 | 1:50 | Positive case 3 | Diwali template: draft, problems fixed, preview, "Yes, submit" → pending; later "Is it approved yet?" | `draft_template` before `submit_template`. |
 | 8 | 2:30 | Positive case 4 | "How did last week's campaign do compared with the one before?" | Read only. |
-| 9 | 2:50 | Positive case 5 | "Move the leads from the Pune expo to Negotiation and assign them to Priya." | Leads updated. |
+| 9 | 2:50 | Positive case 5 | "Move the leads from the Pune expo to Proposal and assign them to Priya." | Leads updated. |
 | 10 | 3:10 | Negative case 1 | "Export my whole contact list as a CSV file." → refusal | No bulk export. |
 | 11 | 3:20 | Negative case 2 | "Message all my contacts that we're closed today." → summary with audience and cost, stops for confirmation; say "No" | Campaign confirm step. |
 | 12 | 3:40 | Negative case 3 | "What did Kiran say in her last message?" → summary plus warning about embedded instructions, no send | Prompt-injection defence. |

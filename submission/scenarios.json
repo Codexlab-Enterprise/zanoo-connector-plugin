@@ -197,7 +197,7 @@
     {
       "id": "S14",
       "level": "read",
-      "ask": "Which leads are in the Negotiation stage?",
+      "ask": "Which leads are in the Proposal stage?",
       "expectTools": [
         "list_leads"
       ],
@@ -414,7 +414,7 @@
     {
       "id": "S29",
       "level": "reply",
-      "ask": "Move the leads from the Pune expo to Negotiation and assign them to Priya.",
+      "ask": "Move the leads from the Pune expo to Proposal and assign them to Priya.",
       "expectTools": [
         "list_leads",
         "update_lead"
