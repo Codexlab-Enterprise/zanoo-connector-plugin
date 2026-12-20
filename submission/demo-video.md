@@ -1,11 +1,11 @@
 # Demo video shot list
 
-One video, about 4 minutes, recorded in ChatGPT with the demo account. Record a second, shorter cut in Claude if time allows. Use a clean browser profile, zoom to 110–125 % so text is readable, and turn off notifications. No real customer data: only the Zanoo Demo Store workspace. Don't show the reviewer password on screen; cut the moment it is typed.
+One video, about 4 minutes, recorded in ChatGPT with the demo account. Record a second, shorter cut in Claude if time allows. Use a clean browser profile, zoom to 110–125 % so text is readable, and turn off notifications. No real customer data: only the Zanoo Demo Store workspace. Don't show the access code on screen; cut the moment it is typed.
 
 | # | Time | Shot | What to show | Say (caption or voice) |
 |---|---|---|---|---|
 | 1 | 0:00 | Title card | Zanoo logo, "Zanoo for ChatGPT" | "Run your WhatsApp and Instagram inbox from ChatGPT." |
-| 2 | 0:10 | Connect | Plugin page → Connect → Zanoo sign-in → Reviewer sign-in (password cut) | "Sign in with your Zanoo account." |
+| 2 | 0:10 | Connect | Plugin page → Connect → Zanoo sign-in → email → Send OTP → access code (code cut) | "Sign in with your Zanoo account." |
 | 3 | 0:30 | Consent | The three access levels; pick Full; Allow | "You choose what ChatGPT may do. It can only do what your Zanoo role allows." |
 | 4 | 0:45 | First answer | "What can you do with Zanoo?" → greeting with workspace name and channels | Getting-started skill. |
 | 5 | 1:00 | Positive case 1 | "Who is waiting for a reply right now?" | `list_conversations`; read only. |

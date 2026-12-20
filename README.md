@@ -89,7 +89,7 @@ The assistant can only do what your role in the Zanoo team allows, whatever leve
 
 The assistant reaches your Zanoo data only when you ask it something, through your own ChatGPT or Claude account. What it reads is then handled by OpenAI or Anthropic under your agreement with them. Zanoo keeps a log of connector actions for 90 days. This plugin itself collects nothing and sends nothing anywhere: it is Markdown and JSON that point your assistant at `https://mcp.zanoo.in/mcp`.
 
-Read the full privacy policy at https://zanoo.in/privacy.
+Read the full privacy policy at https://zanoo.in/legal/privacy.
 
 ## Support
 

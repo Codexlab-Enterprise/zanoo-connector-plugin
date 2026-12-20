@@ -27,7 +27,7 @@
         "shortDescription": "WhatsApp & Instagram inbox",
         "longDescription": "Zanoo is a shared inbox and marketing tool for WhatsApp, Instagram, Messenger, Telegram and web chat. Connect your Zanoo account to run it by asking in plain words.\n\nWhat you can do:\n- See who is waiting for a reply, read a chat, and search messages.\n- Reply to customers, or send an approved WhatsApp template to one person. Every message is shown to you first and goes only after you say yes.\n- Assign and close chats, and add internal notes.\n- Find, create and update contacts, and add or remove tags.\n- Write WhatsApp templates, check them against Meta's rules before you submit, and track approval.\n- Prepare campaigns with the audience size, cost estimate and warnings, then send or schedule them only after you confirm.\n- Move leads through your pipeline, log calls and meetings, and add notes.\n- Read reports on the inbox, campaigns, leads and the Zanoo AI agent, and teach the AI agent new answers.\n\nWho it is for: business owners, support agents, marketers and managers who already use Zanoo.\n\nHow it keeps you in control:\n- When you connect, you choose Look only, Look and reply, or Full. You can do only what your Zanoo role allows.\n- WhatsApp rules still apply: the 24-hour window, opt-outs and template approval.\n- Every action shows in Zanoo as done via ChatGPT, and you can disconnect at any time in Zanoo under Settings, Connected apps.\n\nLimitations: you need a Zanoo account with at least one channel connected. Billing, team members, channel connections, API keys and bulk export stay in the Zanoo app. Some features depend on your Zanoo plan.",
         "developerName": "Codexlab",
-        "category": "Productivity",
+        "category": "Communication",
         "capabilities": [
           "Read chats, contacts, leads and reports",
           "Reply to customers after you confirm",
@@ -37,8 +37,8 @@
         ],
         "websiteURL": "https://zanoo.in",
         "supportURL": "https://zanoo.in/contact",
-        "privacyPolicyURL": "https://zanoo.in/privacy",
-        "termsOfServiceURL": "https://zanoo.in/terms",
+        "privacyPolicyURL": "https://zanoo.in/legal/privacy",
+        "termsOfServiceURL": "https://zanoo.in/legal/terms",
         "defaultPrompt": [
           "Who is waiting for a reply?",
           "Draft a WhatsApp template for a festive offer",
@@ -50,6 +50,7 @@
       },
       "onboardingSkill": "./skills/zanoo-getting-started/SKILL.md",
       "review": {
+        "demo_recording_url": "https://youtu.be/kMSqW9CU4bY",
         "test_cases": {
           "positive": [
             {

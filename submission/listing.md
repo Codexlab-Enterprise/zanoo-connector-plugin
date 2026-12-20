@@ -9,11 +9,11 @@ Text for the ChatGPT plugin directory and the Claude directory. No prices anywhe
 | Display name | 30 | Zanoo |
 | Short description | 30 | WhatsApp & Instagram inbox |
 | Developer name | 80 | Codexlab (the directory shows the verified developer identity) |
-| Category | from the dashboard | Productivity (pick Business instead if the dashboard offers it) |
+| Category | from the dashboard | Communication (the review check asked for a more specific category than Productivity) |
 | Website | | https://zanoo.in |
 | Support | | https://zanoo.in/contact |
-| Privacy policy | | https://zanoo.in/privacy |
-| Terms of service | | https://zanoo.in/terms |
+| Privacy policy | | https://zanoo.in/legal/privacy |
+| Terms of service | | https://zanoo.in/legal/terms |
 | Starter prompts | 3 × 128 | Who is waiting for a reply? · Draft a WhatsApp template for a festive offer · How did last week's campaign do? |
 | Countries | | Every country where Zanoo is sold. Set in the dashboard. |
 
@@ -49,7 +49,7 @@ Text for the ChatGPT plugin directory and the Claude directory. No prices anywhe
 | One-liner | 200 | Reply to customers, send WhatsApp templates and campaigns, and track leads in your Zanoo workspace. |
 | Categories | 1–5 | Business, Productivity, Communication (whichever of these the portal offers) |
 | Documentation | | https://zanoo.in/chatgpt-claude |
-| Privacy policy | | https://zanoo.in/privacy |
+| Privacy policy | | https://zanoo.in/legal/privacy |
 | Support contact | | https://zanoo.in/contact |
 | Icon | | `assets/logo.png` (1024 × 1024) |
 | Use cases | | Answer and organise customer chats; write WhatsApp templates; plan and send campaigns; follow up on leads; read reports. |

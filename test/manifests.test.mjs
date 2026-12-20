@@ -45,7 +45,7 @@ test("Claude plugin.json: known fields, kebab name, version, author, licence, li
   for (const k of ["homepage", "documentationUrl", "supportUrl", "privacyPolicyUrl", "termsOfServiceUrl"]) {
     assert.ok(isHttpsUrl(claude[k]), k);
   }
-  assert.equal(claude.privacyPolicyUrl, "https://zanoo.in/privacy");
+  assert.equal(claude.privacyPolicyUrl, "https://zanoo.in/legal/privacy");
   assert.ok(existsSync(fileAt(claude.icon)), "icon file exists");
 });
 
@@ -91,7 +91,7 @@ test("ChatGPT listing fields are within the submission limits", () => {
   for (const k of ["websiteURL", "supportURL", "privacyPolicyURL", "termsOfServiceURL"]) {
     assert.ok(isHttpsUrl(ui[k]) && ui[k].length <= 1024, k);
   }
-  assert.equal(ui.privacyPolicyURL, "https://zanoo.in/privacy");
+  assert.equal(ui.privacyPolicyURL, "https://zanoo.in/legal/privacy");
   assert.ok(Array.isArray(ui.defaultPrompt) && ui.defaultPrompt.length <= 3);
   assert.equal(new Set(ui.defaultPrompt).size, ui.defaultPrompt.length, "prompts are unique");
   for (const p of ui.defaultPrompt) {

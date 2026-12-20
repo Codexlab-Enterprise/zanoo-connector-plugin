@@ -14,6 +14,6 @@
   "icon": "./assets/logo.png",
   "documentationUrl": "https://zanoo.in/chatgpt-claude",
   "supportUrl": "https://zanoo.in/contact",
-  "privacyPolicyUrl": "https://zanoo.in/privacy",
-  "termsOfServiceUrl": "https://zanoo.in/terms"
+  "privacyPolicyUrl": "https://zanoo.in/legal/privacy",
+  "termsOfServiceUrl": "https://zanoo.in/legal/terms"
 }
