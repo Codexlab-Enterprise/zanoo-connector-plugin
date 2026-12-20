@@ -73,7 +73,7 @@ Text for the ChatGPT plugin directory and the Claude directory. No prices anywhe
 | Field | Text |
 |---|---|
 | Repository | https://github.com/Codexlab-Enterprise/zanoo-connector-plugin (public before listing) |
-| Plugin folder | the repository root |
+| Plugin folder | `plugins/zanoo` |
 | Name | zanoo |
 | Listing description | the README (the directory shows it) |
 | Pair with | the Zanoo MCP connector above (same organisation) |

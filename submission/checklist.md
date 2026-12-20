@@ -49,9 +49,9 @@ Two submissions from the same organisation: the MCP connector, then the plugin b
 ### Plugin bundle
 
 - [ ] The GitHub repository is public, and the default branch holds this release.
-- [ ] `claude plugin validate .` passes with no directory problems.
-- [ ] Portal → Submit new → Plugin bundle → repository and root folder → **Validate**: no blocking findings.
-- [ ] Raise `version` in `.claude-plugin/plugin.json` and `plugin.json` for every release, and add a CHANGELOG entry.
+- [ ] `claude plugin validate plugins/zanoo` passes with no directory problems.
+- [ ] Portal → Submit new → Plugin bundle → repository, plugin path `plugins/zanoo` → **Validate**: no blocking findings.
+- [ ] Raise `version` in `plugins/zanoo/.claude-plugin/plugin.json` and `plugin.json` for every release, and add a CHANGELOG entry.
 - [ ] After both are listed, pair the plugin with the connector.
 
 ## Sources

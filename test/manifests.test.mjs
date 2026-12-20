@@ -6,9 +6,10 @@ import {
   ROOT, MCP_URL, readJson, read, frontMatter, pngSize, contrast, isHttpsUrl, v1ToolNames,
 } from "./lib.mjs";
 
-const claude = readJson(".claude-plugin/plugin.json");
+const PLUGIN = "plugins/zanoo";
+const claude = readJson(`${PLUGIN}/.claude-plugin/plugin.json`);
 const market = readJson(".claude-plugin/marketplace.json");
-const claudeMcp = readJson(".mcp.json");
+const claudeMcp = readJson(`${PLUGIN}/.mcp.json`);
 const openaiManifest = readJson("plugin.json");
 const openaiMcp = readJson("mcp.json");
 const openai = openaiManifest.extensions?.["com.openai"];
@@ -16,7 +17,7 @@ const ui = openai?.interface;
 const fileAt = (p) => join(ROOT, p.replace(/^\.\//, ""));
 
 test("every JSON file parses", () => {
-  for (const f of [".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", ".mcp.json",
+  for (const f of [`${PLUGIN}/.claude-plugin/plugin.json`, ".claude-plugin/marketplace.json", `${PLUGIN}/.mcp.json`,
     "plugin.json", "mcp.json", "tools.json", "package.json",
     "submission/scenarios.json", "submission/openai-test-cases.json"]) {
     assert.doesNotThrow(() => JSON.parse(read(f)), f);
@@ -46,16 +47,17 @@ test("Claude plugin.json: known fields, kebab name, version, author, licence, li
     assert.ok(isHttpsUrl(claude[k]), k);
   }
   assert.equal(claude.privacyPolicyUrl, "https://zanoo.in/legal/privacy");
-  assert.ok(existsSync(fileAt(claude.icon)), "icon file exists");
+  assert.equal(claude.icon, "./.claude-plugin/icon.png", "the directory looks for the icon there");
+  assert.ok(existsSync(join(ROOT, PLUGIN, claude.icon)), "icon file exists");
 });
 
-test("Claude marketplace.json: one plugin at the repo root, same name, no version in the entry", () => {
+test("Claude marketplace.json: one plugin in plugins/zanoo, same name, no version in the entry", () => {
   assert.match(market.name, /^[A-Za-z0-9][\w.-]*$/);
   assert.ok(market.owner?.name);
   assert.equal(market.plugins.length, 1);
   const [entry] = market.plugins;
   assert.equal(entry.name, claude.name);
-  assert.equal(entry.source, "./");
+  assert.equal(entry.source, `./${PLUGIN}`);
   assert.equal(entry.version, undefined, "plugin.json holds the version");
 });
 
@@ -120,7 +122,7 @@ test("ChatGPT icons: square PNGs between 48 and 4096 px, under 5 MiB", () => {
 
 test("ChatGPT onboarding skill is the packaged getting-started skill", () => {
   assert.equal(openai.onboardingSkill, "./skills/zanoo-getting-started/SKILL.md");
-  const fm = frontMatter(readFileSync(fileAt(openai.onboardingSkill), "utf8"));
+  const fm = frontMatter(readFileSync(join(ROOT, PLUGIN, openai.onboardingSkill), "utf8"));
   assert.equal(fm.data.name, "zanoo-getting-started");
 });
 

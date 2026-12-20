@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "zanoo",
-      "source": "./",
+      "source": "./plugins/zanoo",
       "description": "Reply to customers, write WhatsApp templates, plan campaigns and follow up on leads in your Zanoo workspace.",
       "category": "productivity"
     }

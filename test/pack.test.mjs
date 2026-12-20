@@ -4,7 +4,7 @@ import { mkdtempSync, readFileSync, writeFileSync, mkdirSync, cpSync, rmSync } f
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { inflateRawSync, crc32 } from "node:zlib";
-import { pack, packageFiles, checkReferences } from "../scripts/pack-chatgpt.mjs";
+import { pack, packageFiles, checkReferences, sourceOf } from "../scripts/pack-chatgpt.mjs";
 import { ROOT } from "./lib.mjs";
 
 /** Reads a ZIP's central directory and returns [{ name, data }] (deflate or stored). */
@@ -56,7 +56,7 @@ test("pack writes a valid ZIP whose files match the repo byte for byte", () => {
     assert.match(file, /zanoo-chatgpt-\d+\.\d+\.\d+.*\.zip$/);
     const entries = unzip(readFileSync(file));
     assert.deepEqual(entries.map((e) => e.name), files);
-    for (const e of entries) assert.ok(e.data.equals(readFileSync(join(ROOT, e.name))), e.name);
+    for (const e of entries) assert.ok(e.data.equals(readFileSync(join(ROOT, sourceOf(e.name)))), e.name);
   } finally {
     rmSync(out, { recursive: true, force: true });
   }
@@ -79,8 +79,8 @@ test("pack refuses a manifest that points at a missing file", () => {
   const root = tmp();
   try {
     for (const p of ["plugin.json", "mcp.json", "LICENSE"]) cpSync(join(ROOT, p), join(root, p));
-    mkdirSync(join(root, "skills", "zanoo-getting-started"), { recursive: true });
-    cpSync(join(ROOT, "skills/zanoo-getting-started/SKILL.md"), join(root, "skills/zanoo-getting-started/SKILL.md"));
+    mkdirSync(join(root, "plugins/zanoo/skills/zanoo-getting-started"), { recursive: true });
+    cpSync(join(ROOT, "plugins/zanoo/skills/zanoo-getting-started/SKILL.md"), join(root, "plugins/zanoo/skills/zanoo-getting-started/SKILL.md"));
     mkdirSync(join(root, "assets"));
     writeFileSync(join(root, "assets", "readme.txt"), "no icons here");
     assert.throws(() => checkReferences(packageFiles(root), root), /assets\/icon\.png/);

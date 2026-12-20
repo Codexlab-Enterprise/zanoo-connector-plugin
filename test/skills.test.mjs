@@ -4,8 +4,8 @@ import { readdirSync } from "node:fs";
 import { join } from "node:path";
 import { ROOT, SKILL_NAMES, read, frontMatter, toolRefs, v1ToolNames } from "./lib.mjs";
 
-const skills = readdirSync(join(ROOT, "skills")).filter((n) => !n.startsWith(".")).sort();
-const load = (name) => frontMatter(read(`skills/${name}/SKILL.md`));
+const skills = readdirSync(join(ROOT, "plugins/zanoo/skills")).filter((n) => !n.startsWith(".")).sort();
+const load = (name) => frontMatter(read(`plugins/zanoo/skills/${name}/SKILL.md`));
 
 test("the five skills are there, and nothing else", () => {
   assert.deepEqual(skills, SKILL_NAMES);

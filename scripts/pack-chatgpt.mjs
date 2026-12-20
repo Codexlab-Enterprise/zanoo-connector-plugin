@@ -2,8 +2,9 @@
 // Builds the ChatGPT plugin ZIP into dist/.
 //
 // The ZIP holds only what ChatGPT reads: plugin.json and mcp.json at the
-// root, skills/, assets/ and the licence. The Claude files (.claude-plugin/,
-// .mcp.json) and the repo tooling stay out. No dependencies: Node's zlib
+// root, skills/ (taken from the Claude plugin folder plugins/zanoo/skills),
+// assets/ and the licence. The rest of the Claude plugin and the repo
+// tooling stay out. No dependencies: Node's zlib
 // does the compression. Entries are sorted and dated 2026-01-01, so the same
 // files always give the same ZIP.
 //
@@ -17,7 +18,10 @@ import { deflateRawSync, crc32 } from "node:zlib";
 export const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
 
 const ROOT_FILES = ["plugin.json", "mcp.json", "LICENSE"];
-const DIRS = ["skills", "assets"];
+// [folder in the repo, folder in the ZIP]. The skills live once, in the
+// Claude plugin folder, and go into the ZIP at skills/.
+export const SKILLS_DIR = "plugins/zanoo/skills";
+const DIRS = [[SKILLS_DIR, "skills"], ["assets", "assets"]];
 const IGNORED = new Set([".DS_Store", "Thumbs.db", "desktop.ini"]);
 
 // 2026-01-01 00:00:00 in MS-DOS date/time form.
@@ -35,17 +39,23 @@ function walk(dir) {
   return out;
 }
 
-/** The files that go in the ChatGPT ZIP, as paths relative to the repo root (forward slashes). */
+/** The source path in the repo of a ZIP entry name. */
+export function sourceOf(name) {
+  for (const [from, to] of DIRS) if (name.startsWith(`${to}/`)) return `${from}/${name.slice(to.length + 1)}`;
+  return name;
+}
+
+/** The files that go in the ChatGPT ZIP, as their names in the ZIP (forward slashes). */
 export function packageFiles(root = ROOT) {
   const files = [];
   for (const f of ROOT_FILES) {
     if (!existsSync(join(root, f))) throw new Error(`Missing ${f} at the plugin root.`);
     files.push(f);
   }
-  for (const d of DIRS) {
-    const full = join(root, d);
-    if (!existsSync(full)) throw new Error(`Missing ${d}/ at the plugin root.`);
-    for (const f of walk(full)) files.push(relative(root, f).split(sep).join("/"));
+  for (const [from, to] of DIRS) {
+    const full = join(root, from);
+    if (!existsSync(full)) throw new Error(`Missing ${from}/ in the repo.`);
+    for (const f of walk(full)) files.push(`${to}/${relative(full, f).split(sep).join("/")}`);
   }
   return files.sort();
 }
@@ -128,7 +138,7 @@ export function buildZip(entries) {
 export function pack({ root = ROOT, outDir = join(root, "dist") } = {}) {
   const files = packageFiles(root);
   const manifest = checkReferences(files, root);
-  const zip = buildZip(files.map((name) => ({ name, data: readFileSync(join(root, name)) })));
+  const zip = buildZip(files.map((name) => ({ name, data: readFileSync(join(root, sourceOf(name))) })));
   mkdirSync(outDir, { recursive: true });
   const file = join(outDir, `${manifest.name}-chatgpt-${manifest.version}.zip`);
   writeFileSync(file, zip);

@@ -22,8 +22,9 @@ The connector covers the inbox, contacts and tags, WhatsApp templates, campaigns
 
 | Part | Files | Used by |
 |---|---|---|
-| Skills | `skills/*/SKILL.md` | Both |
-| Claude plugin | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json` | Claude, Claude Code |
+| Claude plugin | `plugins/zanoo/` (its own `.claude-plugin/plugin.json`, `.mcp.json`, `skills/`, README and licence) | Claude, Claude Code |
+| Skills | `plugins/zanoo/skills/*/SKILL.md` | Both (the ChatGPT ZIP copies them to `skills/`) |
+| Claude marketplace | `.claude-plugin/marketplace.json` | Claude, Claude Code |
 | ChatGPT plugin | `plugin.json`, `mcp.json`, `assets/` | ChatGPT |
 | Review materials | `submission/` | Directory reviewers |
 
@@ -108,7 +109,9 @@ No dependencies to install. Node 20.19 or later.
 
 `tools.json` is the list of connector tools with their scopes. It is copied by hand for now and will be generated from the server's tool registry. The tests check that every tool named in a skill, a scenario or a review case is on that list.
 
-When you release, raise `version` in both `.claude-plugin/plugin.json` and `plugin.json`, and add a line to `CHANGELOG.md`.
+When you release, raise `version` in both `plugins/zanoo/.claude-plugin/plugin.json` and `plugin.json`, and add a line to `CHANGELOG.md`.
+
+The Claude plugin sits in its own folder because the Claude directory checks only the folder you submit, and refuses repo tooling (scripts, `package.json`, the ChatGPT manifests) inside a plugin.
 
 ## Licence
 
