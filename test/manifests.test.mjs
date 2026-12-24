@@ -71,10 +71,11 @@ test("Claude .mcp.json: the Zanoo connector over HTTP, no headers", () => {
 
 // ---- ChatGPT ----
 
-test("ChatGPT plugin.json: portable schema, same identity and version as the Claude plugin", () => {
+test("ChatGPT plugin.json: portable schema, same identity and minor version as the Claude plugin", () => {
   assert.equal(openaiManifest.$schema, "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json");
   assert.equal(openaiManifest.name, claude.name);
-  assert.equal(openaiManifest.version, claude.version);
+  // Each is released on its own; the skills are shared, so they stay on the same minor version.
+  assert.equal(openaiManifest.version.split(".", 2).join("."), claude.version.split(".", 2).join("."));
   assert.ok(openaiManifest.name.length <= 64);
   assert.ok(openaiManifest.description.length <= 4000);
   assert.ok(openaiManifest.author.name.length <= 120);

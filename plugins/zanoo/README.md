@@ -12,7 +12,31 @@ Ask in plain words, for example:
 - "Reply to Ramesh that his order ships on Monday."
 - "Write a Diwali offer template, show me how it looks, and send it to Meta."
 - "How did last week's campaign do compared with the one before?"
+- "What Instagram posts are scheduled this week? Cancel Friday's."
+- "Show today's orders."
+- "How are my Meta ads doing this month?"
 - "Move the leads from the Pune expo to Proposal and assign them to Priya."
+
+## What it can do in your name
+
+The Zanoo connector has tools that act for you, not only read:
+
+- **Send**: replies to customers, WhatsApp templates, WhatsApp campaigns to many people (now or scheduled), and automated chatflows.
+- **Publish**: Instagram photos, reels, stories and carousels (now or scheduled), and public replies to Instagram comments.
+- **Delete**: Instagram comments, permanently.
+- **Cancel**: campaigns, scheduled Instagram posts and orders. These can't be restarted.
+- **Submit**: WhatsApp templates to Meta for approval.
+- **Change**: contacts, tags, leads, notes, order status, who a chat is assigned to, and the answers your Zanoo AI assistant uses.
+
+It can't make payments or refunds, create or pay for ads, or change team members, permissions, channel connections or API keys.
+
+You choose the access level when you sign in:
+
+- **Look only**: reads, and nothing else.
+- **Look and reply**: also reply to chats and Instagram comments, send a template to one person, assign and close chats, add notes, update contacts and leads, and mark orders fulfilled or cancelled.
+- **Full**: also submit templates, send, schedule and cancel campaigns, publish and cancel Instagram posts, delete Instagram comments, start chatflows, and teach the Zanoo AI assistant new answers.
+
+Whatever level you pick, Claude can only do what your Zanoo role allows.
 
 ## Skills
 
@@ -26,12 +50,12 @@ Ask in plain words, for example:
 
 ## Before you start
 
-You need a Zanoo account with at least one channel connected. The connector is included in every Zanoo plan; plan limits apply as they do in the app. The first time Claude uses the connector, Zanoo's sign-in page opens. You choose what Claude may do (Look only, Look and reply, or Full), and Claude can only do what your Zanoo role allows.
+You need a Zanoo account with at least one channel connected. The connector is included in every Zanoo plan; plan limits apply as they do in the app. The first time Claude uses the connector, Zanoo's sign-in page opens. You choose what Claude may do there.
 
 ## Safety
 
-- Nothing reaches a customer without your yes. Every reply, template send, comment reply and campaign is shown to you first.
-- Campaigns need a one-time confirm code from the summary you approved.
+- Claude is told to show you every reply, template, comment reply and campaign, and to wait for your yes before sending it.
+- Sending a campaign, publishing an Instagram post, deleting comments and cancelling an order also need a one-time confirm code from a summary shown to you first. Zanoo refuses them without it.
 - WhatsApp rules still apply: the 24-hour window, opt-outs and template approval.
 - There is no bulk export, and no tools for billing, team members, channel connections or deleting the workspace.
 - Every action shows in Zanoo as "via Claude". Disconnect any time in Zanoo under Settings → Connected apps.

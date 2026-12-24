@@ -46,7 +46,7 @@ Text for the ChatGPT plugin directory and the Claude directory. No prices anywhe
 |---|---|---|
 | Server URL | | https://mcp.zanoo.in/mcp |
 | Server name | 100 | Zanoo |
-| One-liner | 200 | Reply to customers, send WhatsApp templates and campaigns, and track leads in your Zanoo workspace. |
+| One-liner | 200 | Reply to customers, send WhatsApp campaigns, publish Instagram posts, delete comments and manage leads and orders in your Zanoo workspace. |
 | Categories | 1–5 | Business, Productivity, Communication (whichever of these the portal offers) |
 | Documentation | | https://zanoo.in/chatgpt-claude |
 | Privacy policy | | https://zanoo.in/legal/privacy |
@@ -58,15 +58,25 @@ Text for the ChatGPT plugin directory and the Claude directory. No prices anywhe
 | Authentication | | OAuth 2.1, required. Sign in with Zanoo; Claude registers with its client ID metadata document. No client secret. |
 | Data handling | | Our own API (Zanoo). No personal health data. No sponsored content. |
 
-**Description** (up to 2,000 characters):
+**Description** (up to 2,000 characters). The directory refuses a listing that doesn't say what its tools can send, publish and delete:
 
 > Zanoo is a shared inbox and marketing tool for WhatsApp, Instagram, Messenger, Telegram and web chat. This connector lets you run your Zanoo workspace from Claude.
 >
-> Ask who is waiting for a reply, read a chat, and reply in the customer's language. Send an approved WhatsApp template to someone outside the 24-hour window. Assign and close chats, add notes, and update contacts and tags. Write WhatsApp templates, check them against Meta's rules, and submit them for approval. Prepare a campaign and see the audience size, cost estimate and warnings before you send or schedule it. Move leads through your pipeline and log calls and meetings. Read reports on the inbox, campaigns, leads and the Zanoo AI agent, and teach the AI agent new answers.
+> What it can read: chats, contacts, leads, templates, campaigns, Instagram posts and comments, Meta ad results, orders and bookings taken by your Zanoo AI assistant, and reports.
 >
-> You stay in control. When you connect, you choose Look only, Look and reply, or Full, and Claude can only do what your Zanoo role allows. Nothing reaches a customer until you say yes, and campaigns need a one-time confirmation code from the summary you approved. WhatsApp rules still apply: the 24-hour window, opt-outs and template approval. Every action shows in Zanoo as done via Claude, and you can disconnect at any time from Settings, Connected apps.
+> What it can do in your name:
+> - Send: replies to customers, WhatsApp templates, WhatsApp campaigns to many people (now or scheduled), and automated chatflows.
+> - Publish: Instagram photos, reels, stories and carousels (now or scheduled), and public replies to Instagram comments.
+> - Delete: Instagram comments, permanently.
+> - Cancel: campaigns, scheduled Instagram posts and orders. These can't be restarted.
+> - Submit: WhatsApp templates to Meta for approval.
+> - Change: contacts, tags, leads, notes, order status, who a chat is assigned to, and the answers your Zanoo AI assistant uses.
 >
-> Billing, team members, channel connections, API keys and bulk export stay in the Zanoo app. Some features depend on your Zanoo plan.
+> What it can't do: make payments or refunds, create or pay for ads, or change team members, permissions, channel connections or API keys.
+>
+> You stay in control. When you connect, you choose Look only, Look and reply, or Full. Publishing, deleting comments, campaigns, templates and chatflows need Full. Claude can only do what your Zanoo role allows. Sending a campaign, publishing an Instagram post, deleting comments and cancelling an order also need a one-time code from a summary shown to you first. WhatsApp's own rules still apply: the 24-hour window, opt-outs and template approval. Every action is logged in Zanoo, and you can disconnect at any time from Settings, Connected apps.
+>
+> You need a Zanoo account with at least one channel connected. Some features depend on your Zanoo plan.
 
 ## Claude directory: plugin bundle
 

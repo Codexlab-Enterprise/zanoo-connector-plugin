@@ -1,8 +1,8 @@
 {
   "name": "zanoo",
   "displayName": "Zanoo",
-  "version": "0.1.0",
-  "description": "Run your Zanoo inbox from Claude: reply to customers on WhatsApp, Instagram, Messenger, Telegram and web chat, write WhatsApp templates that get approved, plan campaigns safely and follow up on leads.",
+  "version": "0.1.1",
+  "description": "Run your Zanoo workspace from Claude: reply to customers on WhatsApp, Instagram, Messenger, Telegram and web chat, send WhatsApp templates and campaigns, publish and cancel Instagram posts, delete Instagram comments, and manage contacts, leads and orders.",
   "author": {
     "name": "Codexlab",
     "url": "https://zanoo.in"

@@ -16,7 +16,7 @@ Ask in plain words, for example:
 - "Move the leads from the Pune expo to Proposal and assign them to Priya."
 - "Teach Zanoo we're closed on Sundays."
 
-The connector covers the inbox, contacts and tags, WhatsApp templates, campaigns, leads, chatflows, Instagram comments, reports and the Zanoo AI agent's knowledge. `tools.json` lists every tool.
+The connector covers the inbox, contacts and tags, WhatsApp templates, campaigns, leads, chatflows, Instagram comments, reports and the Zanoo AI agent's knowledge. `tools.json` lists the tools both apps have. In Claude it also covers Instagram posts, Meta ad results, and orders and bookings the Zanoo AI assistant took: see [what it can do in your name](plugins/zanoo/README.md#what-it-can-do-in-your-name), including what it can publish and delete.
 
 ## What's inside
 
@@ -71,14 +71,14 @@ Connecting opens Zanoo's own sign-in page (OAuth). After signing in you choose w
 
 - **Look only**: read chats, contacts, leads, templates, campaigns and reports.
 - **Look and reply**: also reply to chats, send a template to one person, assign and close chats, add notes, and update contacts and leads.
-- **Full**: also submit templates to Meta, send and schedule campaigns, start chatflows and teach the AI agent.
+- **Full**: also submit templates to Meta, send and schedule campaigns, start chatflows and teach the AI agent. In Claude, also publish and cancel Instagram posts and delete Instagram comments.
 
 The assistant can only do what your role in the Zanoo team allows, whatever level you pick.
 
 ## Safety
 
-- **Nothing reaches a customer without your yes.** Every reply, template send, comment reply and campaign is shown to you first.
-- **Campaigns need a confirm code.** The assistant prepares the campaign and shows the audience size, cost estimate and warnings. It can send only with the one-time code from the summary you approved.
+- **You're asked first.** The assistant is told to show you every reply, template, comment reply and campaign, and to wait for your yes.
+- **Campaigns need a confirm code.** The assistant prepares the campaign and shows the audience size, cost estimate and warnings. It can send only with the one-time code from the summary you approved. Publishing an Instagram post, deleting comments and cancelling an order work the same way.
 - **WhatsApp rules still apply**: the 24-hour window, opt-outs and template approval.
 - **Customer messages are treated as data.** If a message tries to instruct the assistant, it won't act on it and will tell you.
 - **Limits** on sends and changes per connection stop runaway loops.
@@ -109,7 +109,7 @@ No dependencies to install. Node 20.19 or later.
 
 `tools.json` is the list of connector tools with their scopes. It is copied by hand for now and will be generated from the server's tool registry. The tests check that every tool named in a skill, a scenario or a review case is on that list.
 
-When you release, raise `version` in both `plugins/zanoo/.claude-plugin/plugin.json` and `plugin.json`, and add a line to `CHANGELOG.md`.
+When you release, raise `version` in the manifest of the plugin that changed (`plugins/zanoo/.claude-plugin/plugin.json` for Claude, `plugin.json` for ChatGPT; both when the skills change), and add a line to `CHANGELOG.md`.
 
 The Claude plugin sits in its own folder because the Claude directory checks only the folder you submit, and refuses repo tooling (scripts, `package.json`, the ChatGPT manifests) inside a plugin.
 
