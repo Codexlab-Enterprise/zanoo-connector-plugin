@@ -5,7 +5,7 @@ Thank you for reviewing Zanoo. This guide shows how to sign in with the demo acc
 ## The demo account
 
 - **Workspace:** Zanoo Demo Store, with sample contacts, chats, templates, campaigns, leads, chatflows and Instagram comments.
-- **Email and access code:** provided in the submission form. They are not in this repository.
+- **Email and access code:** provided in the submission form, as the username and the password. The access code is 6 digits. They are not in this repository.
 - **Nothing to wait for:** the access code is fixed and works straight away. Zanoo sends no email or SMS to the demo account, and there are no email links and no MFA.
 - **Safe to send:** messages, templates and campaigns from this workspace never reach real people. Zanoo marks them as sent, then delivered and read a few seconds later. A submitted template is approved automatically after about a minute.
 
@@ -14,8 +14,8 @@ Thank you for reviewing Zanoo. This guide shows how to sign in with the demo acc
 ### ChatGPT
 
 1. Open the Zanoo plugin and select **Connect**.
-2. Zanoo's sign-in page opens. Keep **Email** selected, enter the email from the submission form and select **Send OTP**.
-3. In the code box, enter the access code from the submission form and select **Verify & Login**. No email is sent; the code from the form is the one to use. Five wrong tries lock it for 15 minutes.
+2. Zanoo's sign-in page opens. Keep **Email** selected, enter the email from the submission form and select **Send OTP**. Don't use **Sign in with password**: the access code doesn't work there.
+3. In the code box, enter the 6-digit access code (the password in the submission form) and select **Verify & Login**. No email is sent; the code from the form is the one to use. Five wrong tries lock it for 15 minutes.
 4. On the consent screen, choose **Full** so every test case works, then select **Allow**.
 5. You return to ChatGPT. Ask "What can you do with Zanoo?" to start.
 

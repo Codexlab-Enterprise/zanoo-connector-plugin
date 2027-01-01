@@ -12,7 +12,7 @@ Tick each line before submitting. Both portals change often: re-read their pages
 - [ ] The docs page https://zanoo.in/chatgpt-claude is live, with connect steps for both apps.
 - [ ] Support page https://zanoo.in/contact is live.
 - [ ] Demo workspace "Zanoo Demo Store" is seeded with the data in the reviewer guide, and sends from it go to the sandbox.
-- [ ] The reviewer account signs in on the normal sign-in page with its email and the fixed access code (`REVIEW_LOGIN_CODE` on Chatbot-auth): no email or SMS is sent, no MFA. The email is in `REVIEW_LOGIN_EMAILS`.
+- [ ] The reviewer account signs in on the normal sign-in page with its email and the fixed access code (`REVIEW_LOGIN_CODE` on Chatbot-auth): no email or SMS is sent, no MFA. The email is in `REVIEW_LOGIN_EMAILS`. The code is exactly 6 digits and not an easy one such as 123456; the auth service ignores any other.
 - [ ] All 30 scenarios in `scenarios.json` pass in both ChatGPT and Claude, including the negatives.
 - [ ] `npm test` passes.
 
@@ -23,7 +23,7 @@ Tick each line before submitting. Both portals change often: re-read their pages
 - [ ] Metadata and skills checks: no issues. Fix in the repo and upload a new ZIP if there are any.
 - [ ] **Domain check:** the portal shows a challenge token. Set it on the MCP service so `https://mcp.zanoo.in/.well-known/openai-apps-challenge` returns exactly the token as plain text, then verify in the portal.
 - [ ] Connect the server: OAuth, client mode CIMD, as in `mcp.json`. Sign in once with the reviewer account. The tool scan finishes with no issues.
-- [ ] **Review details:** enter the reviewer email, the access code, login URL (https://app.zanoo.in) and sign-in notes from the reviewer guide (say plainly that the code is fixed, works at once and no email is sent). Never put them in the ZIP.
+- [ ] **Review details:** enter the reviewer email, the access code, login URL (https://app.zanoo.in) and sign-in notes from the reviewer guide (say plainly that the code is fixed, works at once and no email is sent). Never put them in the ZIP. Then sign in at https://app.zanoo.in in a private window with the email and code copied from the form itself: a wrong code there got version 0.1.0 sent back ("Invalid OTP").
 - [ ] The 5 positive and 3 negative test cases are imported from the ZIP (`openai-test-cases.json`). Run each one with the reviewer account first.
 - [x] Demo video recorded per `demo-video.md`; its link is in `plugin.json` (`review.demo_recording_url`) and the ZIP rebuilt.
 - [ ] Country availability set to every country where Zanoo is sold.
